@@ -24,12 +24,12 @@
 #define REX_PPC_FIXED_FLUSH 0
 #endif
 #endif
-// Dishonored (2026-11-21, from Lazarus 3ee31c0): behind REX_DIET_PLAIN (default 0) until the next PGO collection.
-// These helpers are inlined into nearly every float-using generated function before GCC's profile pass, so dropping
-// their branches changes those functions' CFG checksums: with PGO=use (-Wno-coverage-mismatch) they would all lose
-// their profile silently. Build with -DREX_DIET_PLAIN=1 together with a fresh PGO=gen / collect / PGO=use cycle.
+// Dishonored (2026-11-21, from Lazarus 3ee31c0): REX_DIET_PLAIN switches it (on since the PGO collection of
+// 2026-11-21). These helpers are inlined into nearly every float-using generated function before GCC's profile pass, so
+// switching it changes those functions' CFG checksums: with PGO=use (-Wno-coverage-mismatch) a profile recorded with
+// the other setting is silently lost for them. Change it only together with a fresh PGO=generate / collect / use cycle.
 #ifndef REX_DIET_PLAIN
-#define REX_DIET_PLAIN 0
+#define REX_DIET_PLAIN 1
 #endif
 #if REX_PPC_FIXED_FLUSH && REX_DIET_PLAIN
 #define REX_ONE_MODE_PLAIN(...) return __VA_ARGS__
