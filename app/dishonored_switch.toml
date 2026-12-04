@@ -88,6 +88,9 @@ kernel_critsec_spin = 150
 # overlay / toasts are off (as ME2's release). true brings them back.
 # 2026-11-14 (user): back on for the debug overlay's FPS counter (L+R + d-pad up).
 ui_dev_overlays = true
+# 2026-12-04 (user): the "Achievement Unlocked" pop-up on its own, also with ui_dev_overlays = false (drawn only
+# while one is shown, in the console's language).
+ui_achievement_toasts = true
 
 user_data_root = "/switch/dishonored/userdata"
 log_file = "/switch/dishonored/dishonored.log"

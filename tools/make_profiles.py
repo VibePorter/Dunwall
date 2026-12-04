@@ -130,8 +130,10 @@ banjo_background_compile_core = 3
 # Horizon's CPU boost during loads: off (user's choice).
 dh_load_boost = false
 
-# No ImGui in game (debug overlay, settings menu, log console, achievement overlay / toasts).
+# No ImGui in game (debug overlay, settings menu, log console, achievements overlay)...
 ui_dev_overlays = false
+# ...except the "Achievement Unlocked" pop-up (in the console's language; drawn only while one is shown).
+ui_achievement_toasts = true
 
 # Logging: dishonored.log keeps start-up lines, the frame-rate report, saves, audio dropouts, warnings and errors.
 log_file = "/switch/dishonored/dishonored.log"

@@ -87,6 +87,10 @@ kernel_critsec_spin = 150
 # 2026-11-13 (user): no ImGui in game: the debug overlay, settings menu, log console (L+R + d-pad) and the achievement
 # overlay / toasts are off (as ME2's release). true brings them back.
 ui_dev_overlays = false
+# 2026-12-04: the "Achievement Unlocked" pop-up on its own, also with ui_dev_overlays = false (drawn only while one
+# is shown, in the console's language; false = no pop-ups). To see one without earning it, add
+# ui_achievement_toast_test = 1 (achievement id 1, shown at start-up, not unlocked) for a single run.
+ui_achievement_toasts = true
 
 user_data_root = "/switch/dishonored/userdata"
 log_file = "/switch/dishonored/dishonored.log"

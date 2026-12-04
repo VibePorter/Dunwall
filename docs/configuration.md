@@ -56,6 +56,15 @@ profiling report, stack samples, draw-stage timing and the debug overlay on.
 | `switch_audio_core_mask`, `banjo_background_compile_core` | which cores the audio threads and the background shader work use |
 | `dh_ab_cycle` | A/B rotation for measuring: turns the named features off in turn, 10 s each, with `[ab]` lines |
 
+### Achievements
+
+`ui_achievement_toasts` (on in the shipped file): the "Achievement Unlocked" pop-up, bottom right, with the
+achievement's icon, name and gamerscore, also when `ui_dev_overlays` is off. Names come in the console's language
+(the Switch's system font, so Russian and Polish show as they should); the pop-up exists only while it is on
+screen. `ui_achievement_toast_test = <id>` shows one achievement's pop-up at start-up without unlocking it.
+Unlocks are saved in `userdata/achievements/425307E3.toml`; `names.toml` beside it lists every achievement with
+its name, description and gamerscore in each of the game's languages, for store front-ends.
+
 ### Logs and diagnostics
 
 `log_level`, `switch_profile_report` (the `logs/rex/rex_profile.log` report, see [measuring.md](measuring.md)),
