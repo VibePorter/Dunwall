@@ -1,0 +1,25 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Dishonored",
+  "wikidata": "Q323264",
+  "system": "Xbox 360",
+  "type": "recomp",
+  "original": {
+    "revision": "Title update 0.0.3.17",
+    "region": "Eastern Europe"
+  },
+  "project": "Dunwall",
+  "status": "in-progress",
+  "targets": [
+    "Switch"
+  ],
+  "toolchain": "ReXGlue",
+  "approach": "Static recompilation of the PowerPC code; the game's Direct3D calls replayed on deko3d",
+  "maintainers": [
+    {
+      "name": "VibePorter",
+      "link": "https://github.com/VibePorter"
+    }
+  ],
+  "notes": "No download: you build it from your own copy of the game and its title update."
+}
